@@ -8,11 +8,16 @@
   =============================================================================
 -->
 
-<!-- ═══════════════════════ 1. ANIMATED GLASS HEADER ═══════════════════════ -->
+<!-- ═══════════════════════ 1. 3D WORKSPACE HERO BANNER ═════════════════════ -->
 <p align="center">
   <a href="https://github.com/dhyeykhanpara21">
-    <img src="./assets/header.svg" alt="Dhyey Khanpara — Full Stack Developer" width="100%" />
+    <img src="./assets/workspace-banner.jpg" alt="Dhyey Khanpara — 3D Full-Stack Developer Workspace" width="100%" />
   </a>
+</p>
+
+<!-- ═══════════════════════ 1B. ANIMATED TYPING INTRO ═══════════════════════ -->
+<p align="center">
+  <img src="./assets/typing-intro.svg" alt="Animated Typing Introduction — Dhyey Khanpara" width="100%" />
 </p>
 
 <!-- ═══════════════════════ 2. RECRUITER QUICK-LINK PILLS ═══════════════════ -->
@@ -120,7 +125,7 @@
   </a>
 </p>
 
-<!-- ═══════════════════════ 9. GLASSMORPHISM FOOTER ═════════════════════════ -->
+<!-- ═══════════════════════ 9. 3D WORKSPACE FOOTER ══════════════════════════ -->
 <p align="center">
-  <img src="./assets/footer.svg" alt="Footer" width="100%" />
+  <img src="./assets/workspace-footer.svg" alt="3D Developer Workspace Footer" width="100%" />
 </p>

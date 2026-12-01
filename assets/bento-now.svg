@@ -59,7 +59,7 @@
 
       <rect x="0" y="46" width="382" height="38" rx="10" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
       <text x="16" y="69" class="mono" font-size="11" fill="#94A3B8">CORE</text>
-      <text x="366" y="69.5" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#7DD3FC">TypeScript · React · Node.js</text>
+      <text x="366" y="69.5" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#7DD3FC">React · Next.js · Python · Django</text>
 
       <rect x="0" y="92" width="382" height="38" rx="10" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
       <text x="16" y="115" class="mono" font-size="11" fill="#94A3B8">CLOUD</text>

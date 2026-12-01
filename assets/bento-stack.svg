@@ -86,16 +86,16 @@
       <text x="16" y="54" class="mono" font-size="10.5" fill="#D8B4FE">SERVICES · AUTH · REALTIME</text>
 
       <rect x="16" y="72" width="112" height="28" rx="8" fill="#A855F7" fill-opacity="0.13" stroke="#A855F7" stroke-opacity="0.30" stroke-width="1"/>
-      <text x="72" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#F3E8FF">Node.js</text>
+      <text x="72" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#F3E8FF">Python</text>
 
       <rect x="138" y="72" width="114" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
-      <text x="195" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Express / Nest</text>
+      <text x="195" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Django / DRF</text>
 
       <rect x="16" y="108" width="112" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
-      <text x="72" y="126" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Python / FastAPI</text>
+      <text x="72" y="126" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Node.js / Express</text>
 
       <rect x="138" y="108" width="114" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
-      <text x="195" y="126" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">REST &amp; GraphQL</text>
+      <text x="195" y="126" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">FastAPI / REST</text>
 
       <rect x="16" y="144" width="236" height="26" rx="8" fill="#0F172A" fill-opacity="0.45" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/>
       <text x="134" y="161" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">tRPC · WebSockets · OAuth / JWT</text>

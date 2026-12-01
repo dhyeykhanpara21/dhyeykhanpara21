@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="3D Workspace Footer">
+  <defs>
+    <clipPath id="clipWFoot"><rect width="1200" height="130" rx="22"/></clipPath>
+    <linearGradient id="bgWFoot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0D1229"/>
+      <stop offset="100%" stop-color="#070A18"/>
+    </linearGradient>
+    <radialGradient id="glowWF1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowWF2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#A855F7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blurWF" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#clipWFoot)">
+    <rect width="1200" height="130" fill="url(#bgWFoot)"/>
+    <g filter="url(#blurWF)">
+      <circle cx="260" cy="110" r="160" fill="url(#glowWF1)"/>
+      <circle cx="940" cy="20" r="160" fill="url(#glowWF2)"/>
+    </g>
+
+    <!-- Perspective 3D Desk Grid Floor -->
+    <g stroke="#38BDF8" stroke-opacity="0.14" stroke-width="1">
+      <line x1="0" y1="95" x2="1200" y2="95"/>
+      <line x1="0" y1="112" x2="1200" y2="112"/>
+      <line x1="240" y1="80" x2="120" y2="130"/>
+      <line x1="420" y1="80" x2="360" y2="130"/>
+      <line x1="600" y1="80" x2="600" y2="130"/>
+      <line x1="780" y1="80" x2="840" y2="130"/>
+      <line x1="960" y1="80" x2="1080" y2="130"/>
+    </g>
+
+    <rect x="14" y="12" width="1172" height="106" rx="18" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.2"/>
+    <rect x="160" y="12" width="880" height="2.5" fill="url(#neonLine)"/>
+
+    <!-- Mini Monitor Icons Left & Right -->
+    <g transform="translate(46, 40)" opacity="0.85">
+      <rect x="0" y="0" width="46" height="32" rx="5" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+      <line x1="8" y1="10" x2="32" y2="10" stroke="#38BDF8" stroke-width="2"/>
+      <line x1="8" y1="17" x2="26" y2="17" stroke="#A855F7" stroke-width="2"/>
+      <line x1="8" y1="24" x2="36" y2="24" stroke="#2DD4BF" stroke-width="2"/>
+      <rect x="18" y="32" width="10" height="6" fill="#38BDF8" fill-opacity="0.6"/>
+      <rect x="11" y="38" width="24" height="3" rx="1.5" fill="#38BDF8" fill-opacity="0.8"/>
+    </g>
+
+    <g transform="translate(1108, 40)" opacity="0.85">
+      <rect x="0" y="0" width="46" height="32" rx="5" fill="#0F172A" stroke="#A855F7" stroke-width="1.5"/>
+      <line x1="8" y1="10" x2="36" y2="10" stroke="#A855F7" stroke-width="2"/>
+      <line x1="8" y1="17" x2="28" y2="17" stroke="#38BDF8" stroke-width="2"/>
+      <line x1="8" y1="24" x2="34" y2="24" stroke="#6EE7B7" stroke-width="2"/>
+      <rect x="18" y="32" width="10" height="6" fill="#A855F7" fill-opacity="0.6"/>
+      <rect x="11" y="38" width="24" height="3" rx="1.5" fill="#A855F7" fill-opacity="0.8"/>
+    </g>
+
+    <text x="600" y="54" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#F8FAFC" letter-spacing="0.4">DHYEY KHANPARA · FULL-STACK DEVELOPER WORKSPACE</text>
+    <text x="600" y="78" text-anchor="middle" class="mono" font-size="12" fill="#CBD5E1">Powering off monitors — thanks for exploring my builds. Star a repo or connect anytime!</text>
+    <text x="600" y="100" text-anchor="middle" class="mono" font-size="10.5" fill="#7DD3FC">REACT · NEXT.JS · PYTHON · DJANGO · TYPESCRIPT</text>
+  </g>
+</svg>
