@@ -54,24 +54,24 @@
 <!-- ═══════════════════════ 5. BENTO ROW 3: LIVE PROJECT CARDS ══════════════ -->
 <h3 align="center">✦ Featured Live Projects</h3>
 <p align="center">
-  <sub>Live repository cards pulled dynamically from GitHub — click any card to inspect the architecture &amp; code.</sub>
+  <sub>Click any Glassmorphism project card to inspect the repository &amp; live deployment.</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/dhyeykhanpara21/pal-ai-assistant">
-    <img width="48.5%" src="https://github-readme-stats.vercel.app/api/pin/?username=dhyeykhanpara21&repo=pal-ai-assistant&bg_color=0B1224&border_color=38BDF84D&title_color=F8FAFC&text_color=CBD5E1&icon_color=38BDF8&border_radius=16" alt="pal-ai-assistant" />
+    <img width="48.5%" src="./assets/project-1.svg" alt="pal-ai-assistant" />
   </a>&nbsp;
   <a href="https://github.com/dhyeykhanpara21/3.demo.shubh.sangam1">
-    <img width="48.5%" src="https://github-readme-stats.vercel.app/api/pin/?username=dhyeykhanpara21&repo=3.demo.shubh.sangam1&bg_color=0B1224&border_color=A855F74D&title_color=F8FAFC&text_color=CBD5E1&icon_color=C084FC&border_radius=16" alt="3.demo.shubh.sangam1" />
+    <img width="48.5%" src="./assets/project-2.svg" alt="3.demo.shubh.sangam1" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/dhyeykhanpara21/Nixkart">
-    <img width="48.5%" src="https://github-readme-stats.vercel.app/api/pin/?username=dhyeykhanpara21&repo=Nixkart&bg_color=0B1224&border_color=2DD4BF4D&title_color=F8FAFC&text_color=CBD5E1&icon_color=2DD4BF&border_radius=16" alt="Nixkart" />
+    <img width="48.5%" src="./assets/project-3.svg" alt="Nixkart" />
   </a>&nbsp;
   <a href="https://github.com/original-client-sites/reshape-fitness-new-final">
-    <img width="48.5%" src="https://github-readme-stats.vercel.app/api/pin/?username=original-client-sites&repo=reshape-fitness-new-final&show_owner=true&bg_color=0B1224&border_color=818CF84D&title_color=F8FAFC&text_color=CBD5E1&icon_color=818CF8&border_radius=16" alt="reshape-fitness-new-final" />
+    <img width="48.5%" src="./assets/project-4.svg" alt="reshape-fitness-new-final" />
   </a>
 </p>
 
@@ -82,10 +82,10 @@
 
 <p align="center">
   <a href="https://github.com/dhyeykhanpara21">
-    <img width="48.5%" src="https://github-readme-stats.vercel.app/api?username=dhyeykhanpara21&show_icons=true&count_private=true&bg_color=0B1224&border_color=38BDF84D&title_color=7DD3FC&text_color=CBD5E1&icon_color=38BDF8&ring_color=A855F7&border_radius=16" alt="GitHub Stats" />
+    <img width="48.5%" src="./assets/bento-telemetry.svg" alt="GitHub Stats" />
   </a>&nbsp;
-  <a href="https://github.com/dhyeykhanpara21">
-    <img width="48.5%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhyeykhanpara21&layout=compact&langs_count=6&bg_color=0B1224&border_color=A855F74D&title_color=D8B4FE&text_color=CBD5E1&border_radius=16" alt="Top Languages" />
+  <a href="https://github.com/dhyeykhanpara21?tab=repositories">
+    <img width="48.5%" src="./assets/bento-langs.svg" alt="Top Languages" />
   </a>
 </p>
 
