@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 280" width="450" height="280" role="img" aria-label="Developer Snapshot">
+  <defs>
+    <clipPath id="clipNow">
+      <rect x="0" y="0" width="450" height="280" rx="24"/>
+    </clipPath>
+    <linearGradient id="bgNow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B18"/>
+      <stop offset="100%" stop-color="#0E152B"/>
+    </linearGradient>
+    <radialGradient id="glowNowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowNowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassNow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="borderNow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+    </linearGradient>
+    <filter id="blurNow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .pulse { animation: blink 2s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#clipNow)">
+    <rect width="450" height="280" fill="url(#bgNow)"/>
+    <g filter="url(#blurNow)">
+      <circle cx="370" cy="55" r="145" fill="url(#glowNowA)"/>
+      <circle cx="80" cy="240" r="130" fill="url(#glowNowB)"/>
+    </g>
+
+    <rect x="10" y="12" width="430" height="256" rx="20" fill="url(#glassNow)" stroke="url(#borderNow)" stroke-width="1.2"/>
+    <line x1="34" y1="13" x2="416" y2="13" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1"/>
+
+    <rect x="34" y="34" width="144" height="24" rx="12" fill="#A855F7" fill-opacity="0.14" stroke="#C084FC" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="48" y="50" class="mono" font-size="11" font-weight="600" fill="#E9D5FF" letter-spacing="0.8">02 // SNAPSHOT</text>
+
+    <!-- Key-Value Glass Rows -->
+    <g transform="translate(34, 76)">
+      <rect x="0" y="0" width="382" height="38" rx="10" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
+      <text x="16" y="23" class="mono" font-size="11" fill="#94A3B8">ROLE</text>
+      <text x="366" y="23.5" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#F8FAFC">Full Stack Developer</text>
+
+      <rect x="0" y="46" width="382" height="38" rx="10" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
+      <text x="16" y="69" class="mono" font-size="11" fill="#94A3B8">CORE</text>
+      <text x="366" y="69.5" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#7DD3FC">TypeScript · React · Node.js</text>
+
+      <rect x="0" y="92" width="382" height="38" rx="10" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
+      <text x="16" y="115" class="mono" font-size="11" fill="#94A3B8">CLOUD</text>
+      <text x="366" y="115.5" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#C4B5FD">Docker · PostgreSQL · AWS</text>
+
+      <rect x="0" y="138" width="382" height="38" rx="10" fill="#10B981" fill-opacity="0.09" stroke="#34D399" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="16" y="161" class="mono" font-size="11" fill="#6EE7B7">STATUS</text>
+      <circle class="pulse" cx="190" cy="157" r="4" fill="#34D399"/>
+      <text x="366" y="161.5" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#A7F3D0">Open to Opportunities</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 295" width="1200" height="295" role="img" aria-label="Full Stack Tech Arsenal">
+  <defs>
+    <clipPath id="clipStack">
+      <rect x="0" y="0" width="1200" height="295" rx="24"/>
+    </clipPath>
+    <linearGradient id="bgStack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050916"/>
+      <stop offset="50%" stop-color="#0B1327"/>
+      <stop offset="100%" stop-color="#070C1B"/>
+    </linearGradient>
+    <radialGradient id="glowStackA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowStackB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowStackC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassStack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="borderStack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    </linearGradient>
+    <filter id="blurStack" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#clipStack)">
+    <rect width="1200" height="295" fill="url(#bgStack)"/>
+    <g filter="url(#blurStack)">
+      <circle cx="180" cy="180" r="180" fill="url(#glowStackA)"/>
+      <circle cx="620" cy="60" r="170" fill="url(#glowStackC)"/>
+      <circle cx="1020" cy="210" r="190" fill="url(#glowStackB)"/>
+    </g>
+
+    <rect x="16" y="14" width="1168" height="267" rx="20" fill="url(#glassStack)" stroke="url(#borderStack)" stroke-width="1.2"/>
+    <line x1="40" y1="15" x2="1160" y2="15" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1"/>
+
+    <!-- Header Row -->
+    <rect x="42" y="34" width="212" height="24" rx="12" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="56" y="50" class="mono" font-size="11" font-weight="600" fill="#5EEAD4" letter-spacing="0.8">03 // FULL STACK ARSENAL</text>
+    <text x="1158" y="50" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">PRODUCTION-TESTED TOOLKIT</text>
+
+    <!-- 4 Sub-Bento Tiles (268px wide each, 16px gap: 42 + 268*4 + 16*3 = 1162) -->
+    <!-- Tile 1: Frontend -->
+    <g transform="translate(42, 74)">
+      <rect x="0" y="0" width="268" height="186" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1"/>
+      <rect x="16" y="16" width="8" height="20" rx="4" fill="#38BDF8"/>
+      <text x="34" y="31" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Frontend Craft</text>
+      <text x="16" y="54" class="mono" font-size="10.5" fill="#7DD3FC">UI · STATE · ACCESSIBILITY</text>
+
+      <rect x="16" y="72" width="112" height="28" rx="8" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="72" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E0F2FE">TypeScript</text>
+
+      <rect x="138" y="72" width="114" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="195" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">React 19</text>
+
+      <rect x="16" y="108" width="112" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="72" y="126" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Next.js</text>
+
+      <rect x="138" y="108" width="114" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="195" y="126" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Tailwind CSS</text>
+
+      <rect x="16" y="144" width="236" height="26" rx="8" fill="#0F172A" fill-opacity="0.45" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/>
+      <text x="134" y="161" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">Vite · Zustand · Framer Motion</text>
+    </g>
+
+    <!-- Tile 2: Backend -->
+    <g transform="translate(326, 74)">
+      <rect x="0" y="0" width="268" height="186" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#A855F7" stroke-opacity="0.24" stroke-width="1"/>
+      <rect x="16" y="16" width="8" height="20" rx="4" fill="#A855F7"/>
+      <text x="34" y="31" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Backend &amp; APIs</text>
+      <text x="16" y="54" class="mono" font-size="10.5" fill="#D8B4FE">SERVICES · AUTH · REALTIME</text>
+
+      <rect x="16" y="72" width="112" height="28" rx="8" fill="#A855F7" fill-opacity="0.13" stroke="#A855F7" stroke-opacity="0.30" stroke-width="1"/>
+      <text x="72" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#F3E8FF">Node.js</text>
+
+      <rect x="138" y="72" width="114" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="195" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Express / Nest</text>
+
+      <rect x="16" y="108" width="112" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="72" y="126" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Python / FastAPI</text>
+
+      <rect x="138" y="108" width="114" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="195" y="126" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">REST &amp; GraphQL</text>
+
+      <rect x="16" y="144" width="236" height="26" rx="8" fill="#0F172A" fill-opacity="0.45" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/>
+      <text x="134" y="161" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">tRPC · WebSockets · OAuth / JWT</text>
+    </g>
+
+    <!-- Tile 3: Data & Caching -->
+    <g transform="translate(610, 74)">
+      <rect x="0" y="0" width="268" height="186" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#2DD4BF" stroke-opacity="0.24" stroke-width="1"/>
+      <rect x="16" y="16" width="8" height="20" rx="4" fill="#2DD4BF"/>
+      <text x="34" y="31" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Data &amp; Storage</text>
+      <text x="16" y="54" class="mono" font-size="10.5" fill="#99F6E4">SQL · NOSQL · CACHING</text>
+
+      <rect x="16" y="72" width="112" height="28" rx="8" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="72" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#CCFBF1">PostgreSQL</text>
+
+      <rect x="138" y="72" width="114" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="195" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">MongoDB</text>
+
+      <rect x="16" y="108" width="112" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="72" y="126" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Redis</text>
+
+      <rect x="138" y="108" width="114" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="195" y="126" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Prisma / Drizzle</text>
+
+      <rect x="16" y="144" width="236" height="26" rx="8" fill="#0F172A" fill-opacity="0.45" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/>
+      <text x="134" y="161" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">Supabase · S3 · Queues</text>
+    </g>
+
+    <!-- Tile 4: Cloud & DevOps -->
+    <g transform="translate(894, 74)">
+      <rect x="0" y="0" width="268" height="186" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#818CF8" stroke-opacity="0.24" stroke-width="1"/>
+      <rect x="16" y="16" width="8" height="20" rx="4" fill="#818CF8"/>
+      <text x="34" y="31" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Cloud &amp; DevOps</text>
+      <text x="16" y="54" class="mono" font-size="10.5" fill="#C7D2FE">CONTAINERS · CI/CD · TEST</text>
+
+      <rect x="16" y="72" width="112" height="28" rx="8" fill="#818CF8" fill-opacity="0.14" stroke="#818CF8" stroke-opacity="0.30" stroke-width="1"/>
+      <text x="72" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E0E7FF">Docker</text>
+
+      <rect x="138" y="72" width="114" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="195" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">AWS / Vercel</text>
+
+      <rect x="16" y="108" width="112" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="72" y="126" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">GitHub Actions</text>
+
+      <rect x="138" y="108" width="114" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="195" y="126" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Linux / Nginx</text>
+
+      <rect x="16" y="144" width="236" height="26" rx="8" fill="#0F172A" fill-opacity="0.45" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/>
+      <text x="134" y="161" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">Vitest · Playwright · Git</text>
+    </g>
+  </g>
+</svg>

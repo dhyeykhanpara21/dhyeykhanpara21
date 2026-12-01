@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730 230" width="730" height="230" role="img" aria-label="Engineering Highlights">
+  <defs>
+    <clipPath id="clipImpact">
+      <rect x="0" y="0" width="730" height="230" rx="24"/>
+    </clipPath>
+    <linearGradient id="bgImpact" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A17"/>
+      <stop offset="100%" stop-color="#0C1428"/>
+    </linearGradient>
+    <radialGradient id="glowImpactA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowImpactB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassImpact" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="borderImpact" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+    </linearGradient>
+    <filter id="blurImpact" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#clipImpact)">
+    <rect width="730" height="230" fill="url(#bgImpact)"/>
+    <g filter="url(#blurImpact)">
+      <circle cx="140" cy="200" r="150" fill="url(#glowImpactA)"/>
+      <circle cx="620" cy="40" r="150" fill="url(#glowImpactB)"/>
+    </g>
+
+    <rect x="12" y="12" width="706" height="206" rx="20" fill="url(#glassImpact)" stroke="url(#borderImpact)" stroke-width="1.2"/>
+    <line x1="36" y1="13" x2="694" y2="13" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1"/>
+
+    <rect x="38" y="32" width="218" height="24" rx="12" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="52" y="48" class="mono" font-size="11" font-weight="600" fill="#7DD3FC" letter-spacing="0.8">04 // WHY WORK WITH ME</text>
+
+    <!-- 3 Mini Bento Cards -->
+    <g transform="translate(38, 72)">
+      <rect x="0" y="0" width="208" height="122" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+      <text x="16" y="32" class="sans" font-size="16" font-weight="700" fill="#38BDF8">System Design</text>
+      <text x="16" y="58" class="sans" font-size="12.5" fill="#CBD5E1">Type-safe APIs, clean</text>
+      <text x="16" y="76" class="sans" font-size="12.5" fill="#CBD5E1">schemas, caching, and</text>
+      <text x="16" y="94" class="sans" font-size="12.5" fill="#94A3B8">scalable data flows.</text>
+
+      <rect x="223" y="0" width="208" height="122" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+      <text x="239" y="32" class="sans" font-size="16" font-weight="700" fill="#C084FC">UI &amp; UX Precision</text>
+      <text x="239" y="58" class="sans" font-size="12.5" fill="#CBD5E1">Responsive, accessible</text>
+      <text x="239" y="76" class="sans" font-size="12.5" fill="#CBD5E1">interfaces built for</text>
+      <text x="239" y="94" class="sans" font-size="12.5" fill="#94A3B8">speed &amp; polish.</text>
+
+      <rect x="446" y="0" width="208" height="122" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+      <text x="462" y="32" class="sans" font-size="16" font-weight="700" fill="#2DD4BF">Ship &amp; Automate</text>
+      <text x="462" y="58" class="sans" font-size="12.5" fill="#CBD5E1">Dockerized workflows,</text>
+      <text x="462" y="76" class="sans" font-size="12.5" fill="#CBD5E1">automated testing &amp;</text>
+      <text x="462" y="94" class="sans" font-size="12.5" fill="#94A3B8">reliable CI/CD.</text>
+    </g>
+  </g>
+</svg>
