@@ -18,9 +18,23 @@ def gh_get(url: str):
         return json.loads(resp.read().decode("utf-8"))
 
 
+def fetch_all_repos(username: str):
+    repos = []
+    page = 1
+    while True:
+        batch = gh_get(f"https://api.github.com/users/{username}/repos?per_page=100&page={page}")
+        if not batch:
+            break
+        repos.extend(batch)
+        if len(batch) < 100:
+            break
+        page += 1
+    return repos
+
+
 def main():
     user = gh_get(f"https://api.github.com/users/{USERNAME}")
-    repos = gh_get(f"https://api.github.com/users/{USERNAME}/repos?per_page=100")
+    repos = fetch_all_repos(USERNAME)
 
     public_repos = user.get("public_repos", len(repos))
     followers = user.get("followers", 0)
