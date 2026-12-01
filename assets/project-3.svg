@@ -41,8 +41,8 @@
 
     <circle cx="38" cy="176" r="4.5" fill="#2DD4BF"/>
     <text x="50" y="180" class="mono" font-size="11.5" fill="#E2E8F0">Python · JS · HTML</text>
-    <text x="206" y="180" class="mono" font-size="11.5" fill="#94A3B8">★ 0</text>
-    <text x="252" y="180" class="mono" font-size="11.5" fill="#94A3B8">⑂ 0</text>
+    <text id="repo-stars" x="206" y="180" class="mono" font-size="11.5" fill="#94A3B8">★ 0</text>
+    <text id="repo-forks" x="252" y="180" class="mono" font-size="11.5" fill="#94A3B8">⑂ 0</text>
     <text x="548" y="180" text-anchor="end" class="mono" font-size="11" fill="#5EEAD4">View Repository ↗</text>
   </g>
 </svg>
