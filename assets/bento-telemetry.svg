@@ -45,7 +45,7 @@
 
       <rect x="268" y="68" width="252" height="56" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
       <text x="284" y="91" class="mono" font-size="11" fill="#94A3B8">FORKS RECEIVED</text>
-      <text id="stat-forks" x="504" y="106" text-anchor="end" class="sans" font-size="24" font-weight="800" fill="#818CF8">1</text>
+      <text id="stat-forks" x="504" y="106" text-anchor="end" class="sans" font-size="24" font-weight="800" fill="#818CF8">2</text>
     </g>
   </g>
 </svg>
